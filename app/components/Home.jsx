@@ -31,7 +31,7 @@ const Home = () => {
   const [pictures, setPictures] = useState([]);
   const [uploading, setUploading] = useState(false);
   const [inputs, setInputs] = useState(
-    { cityName: "", experience: "", images: [] , publicId : ""  });
+      { cityName: "", experience: "", images: [] , publicId : ""  });
 
 
   const [openPopupVac, setOpenPopupVac] = useState(false);

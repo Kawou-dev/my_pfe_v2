@@ -164,12 +164,12 @@ const Header = () => {
               <input 
                 value={search} 
                 onChange={handleSearch}
-                className="border-2 rounded-full pl-3 p-[2px] w-[450px]"
+                className="border-2 rounded-full pl-5 p-[2px] w-[450px]"
                 type="text"
                 placeholder={` ${loadingData ? 'Dans un instant...' : 'Rechercher...'}   `}
               />
               <button
-                className="text-xl absolute right-1 top-[6px] cursor-pointer aspect-square rounded-full"
+                className="text-xl absolute right-1 top-[7px] mr-1 cursor-pointer aspect-square rounded-full"
                 type="submit"
               >
                 <CiSearch />

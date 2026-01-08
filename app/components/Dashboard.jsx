@@ -434,7 +434,7 @@ const Dashboard = () => {
               <p className="font-bold"> {nbreFinished} /{todos.length}  </p>
             </div>
             <div>
-              <p className="text-gray-600">En retard</p>
+              <p className="text-gray-600">Non achevées</p>
               <p className="font-bold text-red-500"> {nbreUnFinished} </p>
             </div>
           </div>
